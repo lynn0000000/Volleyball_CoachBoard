@@ -1,0 +1,419 @@
+@{
+    ViewData["Title"] = "主畫面";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"]</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        /* Header 樣式 */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .user-info span {
+            font-weight: 600;
+            color: white;
+            font-size: 16px;
+            padding: 8px 16px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .logout-btn {
+            background: linear-gradient(135deg, rgba(220, 53, 69, 0.8), rgba(231, 76, 60, 0.8));
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            border: 1px solid rgba(255,255,255,0.4);
+            transition: all 0.3s ease;
+            font-size: 14px;
+            font-weight: 600;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .logout-btn:hover {
+            background: linear-gradient(135deg, rgba(220, 53, 69, 0.9), rgba(231, 76, 60, 0.9));
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        /* 主內容區域 */
+        .main-content {
+            padding: 30px;
+            min-height: calc(100vh - 70px);
+        }
+
+        .welcome-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .welcome-title {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .welcome-subtitle {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 48px rgba(0,0,0,0.15);
+        }
+
+        .feature-card.active {
+            border: 3px solid #667eea;
+            background: white;
+            box-shadow: 0 8px 32px rgba(102, 126, 234, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 56px;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        .feature-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .feature-description {
+            color: #666;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* 主按鈕樣式 */
+        .main-cta-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff7675, #fd79a8);
+            color: white;
+            padding: 18px 45px;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 8px 25px rgba(255, 118, 117, 0.3);
+            transition: all 0.3s ease;
+            border: none;
+            margin-top: 25px;
+        }
+
+        .main-cta-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(255, 118, 117, 0.4);
+            text-decoration: none;
+            color: white;
+        }
+
+        /* 響應式設計 */
+        @@media (max-width: 992px) {
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            .welcome-title {
+                font-size: 32px;
+            }
+
+            .welcome-subtitle {
+                font-size: 18px;
+            }
+
+            .main-content {
+                padding: 20px;
+            }
+        }
+
+        @@media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+            }
+
+            .user-info {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .user-info span {
+                font-size: 14px;
+                padding: 6px 12px;
+            }
+
+            .logout-btn {
+                padding: 8px 16px;
+                font-size: 13px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .welcome-title {
+                font-size: 28px;
+            }
+
+            .welcome-subtitle {
+                font-size: 16px;
+            }
+
+            .welcome-card {
+                padding: 30px 20px;
+                margin-bottom: 20px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .feature-card {
+                padding: 25px 20px;
+            }
+
+            .feature-icon {
+                font-size: 48px;
+            }
+
+            .feature-title {
+                font-size: 20px;
+            }
+
+            .feature-description {
+                font-size: 15px;
+            }
+
+            .main-cta-btn {
+                font-size: 18px;
+                padding: 15px 35px;
+            }
+
+            .main-content {
+                padding: 15px;
+            }
+        }
+
+        @@media (max-width: 480px) {
+            .header {
+                padding: 15px;
+            }
+
+            .main-content {
+                padding: 10px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            .welcome-title {
+                font-size: 24px;
+            }
+
+            .welcome-subtitle {
+                font-size: 14px;
+            }
+
+            .welcome-card {
+                padding: 20px 15px;
+            }
+
+            .feature-card {
+                padding: 20px 15px;
+            }
+
+            .feature-icon {
+                font-size: 40px;
+                margin-bottom: 15px;
+            }
+
+            .feature-title {
+                font-size: 18px;
+                margin-bottom: 10px;
+            }
+
+            .feature-description {
+                font-size: 14px;
+            }
+
+            .main-cta-btn {
+                font-size: 16px;
+                padding: 12px 30px;
+            }
+
+            .user-info span {
+                padding: 5px 10px;
+                font-size: 13px;
+            }
+
+            .logout-btn {
+                padding: 6px 15px;
+                font-size: 12px;
+            }
+        }
+
+        /* 超小螢幕優化 */
+        @@media (max-width: 320px) {
+            .welcome-title {
+                font-size: 20px;
+            }
+
+            .feature-title {
+                font-size: 16px;
+            }
+
+            .feature-description {
+                font-size: 13px;
+            }
+
+            .main-cta-btn {
+                font-size: 14px;
+                padding: 10px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <a href="@Url.Action("Index", "Board")" class="logo">
+            🏐 V_CoachBoard
+        </a>
+        
+        <div class="user-info">
+            <span>歡迎回來，@ViewBag.Username</span>
+            <a href="@Url.Action("Logout", "Home")" class="logout-btn">登出</a>
+        </div>
+    </header>
+
+    <!-- 主內容 -->
+    <div class="main-content">
+        <div class="welcome-card">
+            <h1 class="welcome-title">歡迎來到排球戰術板</h1>
+            <p class="welcome-subtitle">您好，<strong>@ViewBag.Username</strong>！開始規劃您的戰術吧！</p>
+            
+            <!-- 進入戰術板的大按鈕 -->
+            <a href="@Url.Action("TacticsBoard", "Board")" class="main-cta-btn">
+                🏐 進入戰術板
+            </a>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card active" onclick="window.location.href='@Url.Action("TacticsBoard", "Board")'" style="cursor: pointer;">
+                <div class="feature-icon">🏐</div>
+                <h3 class="feature-title">戰術板</h3>
+                <p class="feature-description">拖拽球員位置，設計戰術陣型，編輯球員名稱</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3 class="feature-title">隊員管理</h3>
+                <p class="feature-description">管理球隊成員資訊，追蹤每位球員的表現</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3 class="feature-title">數據分析</h3>
+                <p class="feature-description">分析比賽數據，優化戰術策略</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3 class="feature-title">訓練計劃</h3>
+                <p class="feature-description">制定個人化的訓練計劃，提升球隊實力</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 確認登出功能
+        document.querySelector('.logout-btn').addEventListener('click', function(e) {
+            if (!confirm('確定要登出嗎？')) {
+                e.preventDefault();
+            }
+        });
+    </script>
+</body>
+</html>

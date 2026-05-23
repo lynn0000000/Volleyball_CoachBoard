@@ -1,0 +1,1183 @@
+@{
+    ViewData["Title"] = "排球戰術板";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"]</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .header {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 15px 30px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: black;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .back-btn, .logout-btn {
+            background: rgba(255,255,255,0.2);
+            color: black;
+            padding: 8px 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: 1px solid rgba(255,255,255,0.3);
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .back-btn:hover, .logout-btn:hover {
+            background: rgba(255,255,255,0.3);
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .title {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background: #007bff;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #0056b3;
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #545b62;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #c82333;
+        }
+
+       .tactics-board {
+        position: relative;
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ff8c42; /* 橘色主色調 */
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .court {
+        position: relative;
+        width: 100%;
+        height: 450px;
+        background: linear-gradient(90deg, #ff8c42 50%, #ff8c42 50%); /* 橘色漸層，左右兩側稍微不同色調 */
+        border: 4px solid white;
+    }
+
+        .court-lines {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .center-line {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            width: 3px;
+            height: 100%;
+            background: white;
+            transform: translateX(-50%);
+        }
+
+        .attack-line {
+            position: absolute;
+            width: 3px;
+            height: 100%;
+            background: white;
+            top: 0;
+        }
+
+        .left-attack-line {
+            left: 25%;
+        }
+
+        .right-attack-line {
+            right: 25%;
+        }
+
+        .net {
+            position: absolute;
+            left: 50%;
+            top: -5px;
+            width: 4px;
+            height: calc(100% + 10px);
+            background: #333;
+            transform: translateX(-50%);
+            z-index: 10;
+        }
+
+        .player {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+            color: white;
+            cursor: move;
+            user-select: none;
+            transition: all 0.2s ease;
+            border: 3px solid white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .player:hover {
+            transform: scale(1.1);
+            z-index: 100;
+        }
+
+        .player.dragging {
+            transform: scale(1.2);
+            z-index: 1000;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+        }
+
+        .team-a {
+            background: #e74c3c;
+        }
+
+        .team-b {
+            background: #3498db;
+        }
+
+        .player-name {
+            background: transparent;
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+            text-align: center;
+            width: 40px;
+            outline: none;
+            pointer-events: auto;
+        }
+
+        .player-name:focus {
+            background: rgba(255,255,255,0.2);
+            border-radius: 3px;
+        }
+
+        .side-panel {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .team-panel {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #dee2e6;
+        }
+
+        .team-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .team-a-title {
+            color: #e74c3c;
+        }
+
+        .team-b-title {
+            color: #3498db;
+        }
+
+        .player-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .player-info {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid #dee2e6;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .player-info:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .player-info.team-a {
+            border-color: #e74c3c;
+        }
+
+        .player-info.team-b {
+            border-color: #3498db;
+        }
+
+        .player-position {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        /* 自定義對話框樣式 */
+        .custom-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .custom-modal.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 450px;
+            min-width: 400px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+            transform: scale(0.8);
+            transition: all 0.3s ease;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .custom-modal.show .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        .form-input:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+        }
+
+        .form-select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        .form-select:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .modal-btn {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .modal-btn-primary {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+        }
+
+        .modal-btn-primary:hover {
+            background: linear-gradient(135deg, #0056b3, #004085);
+            transform: translateY(-2px);
+        }
+
+        .modal-btn-secondary {
+            background: #f8f9fa;
+            color: #6c757d;
+            border: 2px solid #e0e0e0;
+        }
+
+        .modal-btn-secondary:hover {
+            background: #e9ecef;
+            border-color: #c0c0c0;
+        }
+
+        .player-edit-icon {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ffc107;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            cursor: pointer;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 150;
+        }
+
+        .player:hover .player-edit-icon {
+            opacity: 1;
+        }
+
+        /* 響應式設計 */
+        @@media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .controls {
+                flex-direction: column;
+            }
+
+            .court {
+                height: 350px;
+            }
+
+            .player {
+                width: 40px;
+                height: 40px;
+                font-size: 10px;
+            }
+
+            .player-name {
+                width: 30px;
+                font-size: 10px;
+            }
+
+            .side-panel {
+                grid-template-columns: 1fr;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .title {
+                font-size: 22px;
+            }
+
+            .modal-content {
+                min-width: 300px;
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">🏐 V_CoachBoard - 戰術板</div>
+        <div class="user-info">
+            <span>歡迎，@ViewBag.Username</span>
+            <a href="@Url.Action("Index", "Board")" class="back-btn">返回主頁</a>
+            <a href="@Url.Action("Logout", "Home")" class="logout-btn">登出</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1 class="title">排球戰術板</h1>
+        
+        <div class="controls">
+            <button class="btn btn-primary" onclick="resetPositions()">重置位置</button>
+            <button class="btn btn-secondary" onclick="showSaveDialog()">保存戰術</button>
+            <button class="btn btn-secondary" onclick="showLoadDialog()">載入戰術</button>
+            <button class="btn btn-danger" onclick="clearAll()">清空戰術板</button>
+        </div>
+
+        <div class="tactics-board">
+            <div class="court" id="court">
+                <div class="court-lines">
+                    <div class="center-line"></div>
+                    <div class="attack-line left-attack-line"></div>
+                    <div class="attack-line right-attack-line"></div>
+                    <div class="net"></div>
+                </div>
+
+                <!-- A隊球員 (左側) -->
+                <div class="player team-a" data-team="a" data-position="1" data-role="主攻手" style="left: 10%; top: 20%;">
+                    <input type="text" class="player-name" value="A1" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-a" data-team="a" data-position="2" data-role="副攻手" style="left: 10%; top: 50%;">
+                    <input type="text" class="player-name" value="A2" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-a" data-team="a" data-position="3" data-role="主攻手" style="left: 10%; top: 80%;">
+                    <input type="text" class="player-name" value="A3" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-a" data-team="a" data-position="4" data-role="副攻手" style="left: 35%; top: 20%;">
+                    <input type="text" class="player-name" value="A4" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-a" data-team="a" data-position="5" data-role="舉球員" style="left: 38%; top: 50%;">
+                    <input type="text" class="player-name" value="A5" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-a" data-team="a" data-position="6" data-role="自由球員" style="left: 35%; top: 80%;">
+                    <input type="text" class="player-name" value="A6" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+
+                <!-- B隊球員 (右側) -->
+                <div class="player team-b" data-team="b" data-position="1" data-role="主攻手" style="right: 10%; top: 20%;">
+                    <input type="text" class="player-name" value="B1" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-b" data-team="b" data-position="2" data-role="副攻手" style="right: 10%; top: 50%;">
+                    <input type="text" class="player-name" value="B2" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-b" data-team="b" data-position="3" data-role="主攻手" style="right: 10%; top: 80%;">
+                    <input type="text" class="player-name" value="B3" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-b" data-team="b" data-position="4" data-role="副攻手" style="right: 35%; top: 20%;">
+                    <input type="text" class="player-name" value="B4" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-b" data-team="b" data-position="5" data-role="舉球員" style="right: 38%; top: 50%;">
+                    <input type="text" class="player-name" value="B5" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+                <div class="player team-b" data-team="b" data-position="6" data-role="自由球員" style="right: 35%; top: 80%;">
+                    <input type="text" class="player-name" value="B6" maxlength="3">
+                    <div class="player-edit-icon" onclick="editPlayerModal(this.parentElement)">✏️</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="side-panel">
+            <div class="team-panel">
+                <h3 class="team-title team-a-title">A隊球員</h3>
+                <div class="player-list" id="team-a-list">
+                    <!-- 動態生成 -->
+                </div>
+            </div>
+            <div class="team-panel">
+                <h3 class="team-title team-b-title">B隊球員</h3>
+                <div class="player-list" id="team-b-list">
+                    <!-- 動態生成 -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 自定義對話框 -->
+    <div class="custom-modal" id="customModal">
+        <div class="modal-content">
+            <div class="modal-title" id="modalTitle">編輯球員</div>
+            <div id="modalBody">
+                <!-- 動態內容 -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let isDragging = false;
+        let currentPlayer = null;
+        let startPos = { x: 0, y: 0 };
+        let currentEditingPlayer = null;
+
+        // 初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            initializePlayers();
+            updatePlayerLists();
+        });
+
+        // 初始化球員拖拽功能
+        function initializePlayers() {
+            const players = document.querySelectorAll('.player');
+            
+            players.forEach(player => {
+                // 滑鼠事件
+                player.addEventListener('mousedown', function(e) {
+                    if (e.target.classList.contains('player-name') || e.target.classList.contains('player-edit-icon')) return;
+                    startDrag(e);
+                });
+                
+                // 觸控事件
+                player.addEventListener('touchstart', function(e) {
+                    if (e.target.classList.contains('player-name') || e.target.classList.contains('player-edit-icon')) return;
+                    startDrag(e);
+                }, { passive: false });
+                
+                // 名稱輸入事件
+                const nameInput = player.querySelector('.player-name');
+                nameInput.addEventListener('input', updatePlayerLists);
+                nameInput.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                });
+                nameInput.addEventListener('mousedown', function(e) {
+                    e.stopPropagation();
+                });
+            });
+
+            // 全局事件
+            document.addEventListener('mousemove', drag);
+            document.addEventListener('mouseup', endDrag);
+            document.addEventListener('touchmove', drag, { passive: false });
+            document.addEventListener('touchend', endDrag);
+        }
+
+        function startDrag(e) {
+            e.preventDefault();
+            isDragging = true;
+            currentPlayer = e.target.closest('.player');
+            currentPlayer.classList.add('dragging');
+            
+            const rect = currentPlayer.getBoundingClientRect();
+            
+            if (e.type === 'touchstart') {
+                startPos = {
+                    x: e.touches[0].clientX - rect.left,
+                    y: e.touches[0].clientY - rect.top
+                };
+            } else {
+                startPos = {
+                    x: e.clientX - rect.left,
+                    y: e.clientY - rect.top
+                };
+            }
+        }
+
+        function drag(e) {
+            if (!isDragging || !currentPlayer) return;
+            
+            e.preventDefault();
+            
+            const court = document.getElementById('court');
+            const courtRect = court.getBoundingClientRect();
+            
+            let clientX, clientY;
+            if (e.type === 'touchmove') {
+                clientX = e.touches[0].clientX;
+                clientY = e.touches[0].clientY;
+            } else {
+                clientX = e.clientX;
+                clientY = e.clientY;
+            }
+            
+            let newX = clientX - courtRect.left - startPos.x;
+            let newY = clientY - courtRect.top - startPos.y;
+            
+            // 邊界檢查
+            const playerSize = 50;
+            newX = Math.max(0, Math.min(newX, courtRect.width - playerSize));
+            newY = Math.max(0, Math.min(newY, courtRect.height - playerSize));
+            
+            // 轉換為百分比
+            const xPercent = (newX / courtRect.width) * 100;
+            const yPercent = (newY / courtRect.height) * 100;
+            
+            currentPlayer.style.left = xPercent + '%';
+            currentPlayer.style.top = yPercent + '%';
+            currentPlayer.style.right = 'auto';
+        }
+
+        function endDrag() {
+            if (currentPlayer) {
+                currentPlayer.classList.remove('dragging');
+            }
+            isDragging = false;
+            currentPlayer = null;
+        }
+
+        // 顯示自定義對話框
+        function showModal(title, content) {
+            const modal = document.getElementById('customModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalBody = document.getElementById('modalBody');
+            
+            modalTitle.textContent = title;
+            modalBody.innerHTML = content;
+            
+            modal.classList.add('show');
+        }
+
+        // 隱藏對話框
+        function hideModal() {
+            const modal = document.getElementById('customModal');
+            modal.classList.remove('show');
+        }
+
+        // 點擊對話框外部關閉
+        document.getElementById('customModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                hideModal();
+            }
+        });
+
+        // 編輯球員模態框
+        function editPlayerModal(playerElement) {
+            currentEditingPlayer = playerElement;
+            const currentName = playerElement.querySelector('.player-name').value;
+            const currentRole = playerElement.dataset.role || '主攻手';
+            
+            const content = `
+                <div class="form-group">
+                    <label class="form-label">球員名稱</label>
+                    <input type="text" class="form-input" id="editPlayerName" value="${currentName}" maxlength="10" placeholder="請輸入球員名稱">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">位置</label>
+                    <select class="form-select" id="editPlayerRole">
+                        <option value="主攻手" ${currentRole === '主攻手' ? 'selected' : ''}>主攻手</option>
+                        <option value="副攻手" ${currentRole === '副攻手' ? 'selected' : ''}>副攻手</option>
+                        <option value="舉球員" ${currentRole === '舉球員' ? 'selected' : ''}>舉球員</option>
+                        <option value="自由球員" ${currentRole === '自由球員' ? 'selected' : ''}>自由球員</option>
+                        <option value="攔中" ${currentRole === '攔中應' ? 'selected' : ''}>攔中</option>
+                        @* <option value="替補" ${currentRole === '替補' ? 'selected' : ''}>替補</option> *@
+                    </select>
+                </div>
+                <div class="modal-buttons">
+                    <button class="modal-btn modal-btn-primary" onclick="savePlayerEdit()">
+                        ✓ 保存
+                    </button>
+                    <button class="modal-btn modal-btn-secondary" onclick="hideModal()">
+                        ✕ 取消
+                    </button>
+                </div>
+            `;
+            
+            showModal('編輯球員資訊', content);
+            
+            // 聚焦到名稱輸入框
+            setTimeout(() => {
+                document.getElementById('editPlayerName').focus();
+            }, 100);
+        }
+
+        // 保存球員編輯
+        function savePlayerEdit() {
+            const newName = document.getElementById('editPlayerName').value.trim();
+            const newRole = document.getElementById('editPlayerRole').value;
+            
+            if (!newName) {
+                showNotification('請輸入球員名稱！', 'error');
+                return;
+            }
+            
+            if (currentEditingPlayer) {
+                currentEditingPlayer.querySelector('.player-name').value = newName;
+                currentEditingPlayer.dataset.role = newRole;
+                updatePlayerLists();
+                showNotification(`球員資訊已更新：${newName} - ${newRole}`, 'success');
+            }
+            
+            hideModal();
+        }
+
+        // 顯示通知
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: ${type === 'success' ? '#28a745' : type === 'error' ? '#dc3545' : '#007bff'};
+                color: white;
+                padding: 15px 20px;
+                border-radius: 10px;
+                z-index: 11000;
+                font-weight: 600;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+                transform: translateX(100%);
+                transition: all 0.3s ease;
+            `;
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        // 重置位置
+        function resetPositions() {
+            const content = `
+                <p style="text-align: center; margin-bottom: 25px; color: #666;">
+                    確定要將所有球員重置到預設位置嗎？
+                </p>
+                <div class="modal-buttons">
+                    <button class="modal-btn modal-btn-primary" onclick="confirmReset()">
+                        ✓ 確定重置
+                    </button>
+                    <button class="modal-btn modal-btn-secondary" onclick="hideModal()">
+                        ✕ 取消
+                    </button>
+                </div>
+            `;
+            
+            showModal('重置球員位置', content);
+        }
+
+        function confirmReset() {
+            const players = document.querySelectorAll('.player');
+            const defaultPositions = [
+                // A隊
+                { left: '10%', top: '20%', right: 'auto' },
+                { left: '10%', top: '50%', right: 'auto' },
+                { left: '10%', top: '80%', right: 'auto' },
+                { left: '35%', top: '20%', right: 'auto' },
+                { left: '38%', top: '50%', right: 'auto' },
+                { left: '35%', top: '80%', right: 'auto' },
+                // B隊
+                { right: '10%', top: '20%', left: 'auto' },
+                { right: '10%', top: '50%', left: 'auto' },
+                { right: '10%', top: '80%', left: 'auto' },
+                { right: '35%', top: '20%', left: 'auto' },
+                { right: '38%', top: '50%', left: 'auto' },
+                { right: '35%', top: '80%', left: 'auto' }
+            ];
+
+            players.forEach((player, index) => {
+                const pos = defaultPositions[index];
+                Object.assign(player.style, pos);
+            });
+            
+            hideModal();
+            showNotification('位置已重置！', 'success');
+        }
+
+        // 更新球員列表
+        function updatePlayerLists() {
+            const teamAList = document.getElementById('team-a-list');
+            const teamBList = document.getElementById('team-b-list');
+            
+            teamAList.innerHTML = '';
+            teamBList.innerHTML = '';
+            
+            document.querySelectorAll('.player').forEach(player => {
+                const team = player.dataset.team;
+                const name = player.querySelector('.player-name').value;
+                const position = player.dataset.position;
+                const role = player.dataset.role || '位置' + position;
+                
+                const playerInfo = document.createElement('div');
+                playerInfo.className = `player-info team-${team}`;
+                playerInfo.innerHTML = `
+                    <div style="font-weight: bold;">${name}</div>
+                    <div class="player-position">${role}</div>
+                `;
+                
+                // 添加點擊事件來編輯球員
+                playerInfo.addEventListener('click', function() {
+                    editPlayerModal(player);
+                });
+                
+                if (team === 'a') {
+                    teamAList.appendChild(playerInfo);
+                } else {
+                    teamBList.appendChild(playerInfo);
+                }
+            });
+        }
+
+        // 顯示保存對話框
+        function showSaveDialog() {
+            const content = `
+                <div class="form-group">
+                    <label class="form-label">戰術名稱</label>
+                    <input type="text" class="form-input" id="tacticsName" placeholder="請輸入戰術名稱" maxlength="50">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">戰術描述 (可選)</label>
+                    <input type="text" class="form-input" id="tacticsDescription" placeholder="請輸入戰術描述" maxlength="200">
+                </div>
+                <div class="modal-buttons">
+                    <button class="modal-btn modal-btn-primary" onclick="saveTactics()">
+                        💾 保存戰術
+                    </button>
+                    <button class="modal-btn modal-btn-secondary" onclick="hideModal()">
+                        ✕ 取消
+                    </button>
+                </div>
+            `;
+            
+            showModal('保存戰術', content);
+            
+            setTimeout(() => {
+                document.getElementById('tacticsName').focus();
+            }, 100);
+        }
+
+        // 保存戰術
+        function saveTactics() {
+            const name = document.getElementById('tacticsName').value.trim();
+            const description = document.getElementById('tacticsDescription').value.trim();
+            
+            if (!name) {
+                showNotification('請輸入戰術名稱！', 'error');
+                return;
+            }
+            
+            const formation = {};
+            document.querySelectorAll('.player').forEach(player => {
+                const id = player.dataset.team + player.dataset.position;
+                formation[id] = {
+                    left: player.style.left,
+                    top: player.style.top,
+                    right: player.style.right,
+                    name: player.querySelector('.player-name').value,
+                    role: player.dataset.role || '位置' + player.dataset.position
+                };
+            });
+            
+            fetch('/Board/SaveTactics', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    title: name,
+                    description: description,
+                    tactics: formation
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    hideModal();
+                    showNotification('戰術保存成功！', 'success');
+                } else {
+                    showNotification('保存失敗：' + data.message, 'error');
+                }
+            })
+            .catch(error => {
+                console.error('保存錯誤:', error);
+                showNotification('保存失敗，請重試！', 'error');
+            });
+        }
+
+        // 顯示載入對話框
+        function showLoadDialog() {
+            fetch('/Board/GetTacticsList')
+            .then(response => response.json())
+            .then(data => {
+                if (data.length === 0) {
+                    showNotification('沒有保存的戰術！', 'info');
+                    return;
+                }
+                
+                let tacticsOptions = '';
+                data.forEach((tactics, index) => {
+                    const updateTime = tactics.createdAt ? new Date(tactics.createdAt).toLocaleString() : '未知時間';
+                    tacticsOptions += `
+                        <div style="
+                            padding: 15px;
+                            margin: 10px 0;
+                            border: 2px solid #e0e0e0;
+                            border-radius: 10px;
+                            cursor: pointer;
+                            transition: all 0.3s ease;
+                        " onclick="loadTactics('${tactics.name || tactics.title}')" 
+                           onmouseover="this.style.borderColor='#007bff'; this.style.backgroundColor='#f8f9ff'"
+                           onmouseout="this.style.borderColor='#e0e0e0'; this.style.backgroundColor='white'">
+                            <div style="font-weight: bold; font-size: 16px; color: #333;">${tactics.name || tactics.title}</div>
+                            <div style="color: #666; font-size: 14px; margin-top: 5px;">${tactics.description || '無描述'}</div>
+                            <div style="color: #999; font-size: 12px; margin-top: 5px;">更新時間: ${updateTime}</div>
+                        </div>
+                    `;
+                });
+                
+                const content = `
+                    <div style="max-height: 300px; overflow-y: auto;">
+                        ${tacticsOptions}
+                    </div>
+                    <div class="modal-buttons" style="margin-top: 20px;">
+                        <button class="modal-btn modal-btn-secondary" onclick="hideModal()" style="width: 100%;">
+                            ✕ 取消
+                        </button>
+                    </div>
+                `;
+                
+                showModal('選擇戰術', content);
+            })
+            .catch(error => {
+                console.error('載入列表錯誤:', error);
+                showNotification('載入戰術列表失敗！', 'error');
+            });
+        }
+
+        // 載入戰術
+        function loadTactics(tacticsName) {
+            fetch(`/Board/LoadTactics?tacticsName=${encodeURIComponent(tacticsName)}`)
+            .then(response => response.json())
+            .then(data => {
+                if (!data.success) {
+                    showNotification('載入失敗：' + data.message, 'error');
+                    return;
+                }
+                
+                const formationData = data.formationData;
+                if (formationData) {
+                    document.querySelectorAll('.player').forEach(player => {
+                        const id = player.dataset.team + player.dataset.position;
+                        if (formationData[id]) {
+                            const playerData = formationData[id];
+                            
+                            // 設定位置
+                            if (playerData.left) {
+                                player.style.left = playerData.left;
+                                player.style.right = 'auto';
+                            } else if (playerData.right) {
+                                player.style.right = playerData.right;
+                                player.style.left = 'auto';
+                            }
+                            
+                            if (playerData.top) {
+                                player.style.top = playerData.top;
+                            }
+                            
+                            // 設定名稱和位置
+                            if (playerData.name) {
+                                player.querySelector('.player-name').value = playerData.name;
+                            }
+                            
+                            if (playerData.role) {
+                                player.dataset.role = playerData.role;
+                            }
+                        }
+                    });
+                    
+                    updatePlayerLists();
+                    hideModal();
+                    showNotification(`戰術 "${tacticsName}" 已載入！`, 'success');
+                } else {
+                    showNotification('戰術數據格式錯誤！', 'error');
+                }
+            })
+            .catch(error => {
+                console.error('載入戰術錯誤:', error);
+                showNotification('載入失敗，請重試！', 'error');
+            });
+        }
+
+        // 清空戰術板
+        function clearAll() {
+            const content = `
+                <p style="text-align: center; margin-bottom: 25px; color: #666;">
+                    確定要清空所有球員名稱並重置位置嗎？
+                </p>
+                <div class="modal-buttons">
+                    <button class="modal-btn modal-btn-primary" onclick="confirmClear()">
+                        ✓ 確定清空
+                    </button>
+                    <button class="modal-btn modal-btn-secondary" onclick="hideModal()">
+                        ✕ 取消
+                    </button>
+                </div>
+            `;
+            
+            showModal('清空戰術板', content);
+        }
+
+        function confirmClear() {
+            // 重置球員名稱和位置
+            document.querySelectorAll('.player-name').forEach(input => {
+                const team = input.closest('.player').dataset.team;
+                const position = input.closest('.player').dataset.position;
+                input.value = team.toUpperCase() + position;
+                
+                // 重置為預設位置
+                const player = input.closest('.player');
+                const defaultRoles = {
+                    '1': '副攻手', '2': '攔中', '3': '主攻手',
+                    '4': '主攻手', '5': '自由球員', '6': '舉球員'
+                };
+                player.dataset.role = defaultRoles[position] || '替補';
+            });
+            
+            confirmReset(); // 重置位置
+            updatePlayerLists();
+            hideModal();
+            showNotification('戰術板已清空！', 'success');
+        }
+
+        // 確認登出
+        document.querySelector('.logout-btn').addEventListener('click', function(e) {
+            const content = `
+                <p style="text-align: center; margin-bottom: 25px; color: #666;">
+                    確定要登出嗎？
+                </p>
+                <div class="modal-buttons">
+                    <button class="modal-btn modal-btn-primary" onclick="window.location.href='@Url.Action("Logout", "Home")'">
+                        ✓ 確定登出
+                    </button>
+                    <button class="modal-btn modal-btn-secondary" onclick="hideModal()">
+                        ✕ 取消
+                    </button>
+                </div>
+            `;
+            
+            showModal('確認登出', content);
+            e.preventDefault();
+        });
+    </script>
+</body>
+</html>

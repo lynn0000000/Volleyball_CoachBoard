@@ -1,0 +1,313 @@
+@{
+    ViewBag.Title = "戰術板";
+}
+
+@* <h2>排球教練戰術板</h2> *@
+
+<!-- 球員位置 1-6 上半場 7-12 下半場 -->
+<div class="court-container">
+    <canvas id="court"></canvas>
+    @* <!-- 藍隊（上半場） -->
+    <div class="player-group" data-id="1" style="left:16.7%;top:42%;"><div class="player blue">1</div><div class="player-name">球員1</div></div>
+    <div class="player-group" data-id="2" style="left:50%;top:42%;"><div class="player blue">2</div><div class="player-name">球員2</div></div>
+    <div class="player-group" data-id="3" style="left:83.3%;top:42%;"><div class="player blue">3</div><div class="player-name">球員3</div></div>
+    <div class="player-group" data-id="4" style="left:16.7%;top:20%;"><div class="player blue">4</div><div class="player-name">球員4</div></div>
+    <div class="player-group" data-id="5" style="left:50%;top:20%;"><div class="player blue">5</div><div class="player-name">球員5</div></div>
+    <div class="player-group" data-id="6" style="left:83.3%;top:20%;"><div class="player blue">6</div><div class="player-name">球員6</div></div> *@
+    <!-- 紅隊（下半場） -->
+    <div class="player-group" data-id="7" style="left:16.7%;top:58%;"><div class="player red">1</div><div class="player-name">球員1</div></div>
+    <div class="player-group" data-id="8" style="left:50%;top:58%;"><div class="player red">2</div><div class="player-name">球員2</div></div>
+    <div class="player-group" data-id="9" style="left:83.3%;top:58%;"><div class="player red">3</div><div class="player-name">球員3</div></div>
+    <div class="player-group" data-id="10" style="left:16.7%;top:80%;"><div class="player red">4</div><div class="player-name">球員4</div></div>
+    <div class="player-group" data-id="11" style="left:50%;top:80%;"><div class="player red">5</div><div class="player-name">球員5</div></div>
+    <div class="player-group" data-id="12" style="left:83.3%;top:80%;"><div class="player red">6</div><div class="player-name">球員6</div></div>
+</div>
+<!-- 編輯球員 Modal -->
+
+<div id="editModal" class="modal-bg" style="display:none;">
+    <div class="modal">
+        <h3>編輯球員資料</h3>
+        <form id="editForm" autocomplete="off">
+            <div class="modal-row">
+                <label>名稱</label>
+                <input type="text" id="playerName" required />
+            </div>
+            <div class="modal-row">
+                <label>號碼</label>
+                <input type="number" id="playerNumber" min="1" max="99" required />
+            </div>
+            <div class="modal-row">
+                <label>位置</label>
+                <select id="playerPosition">
+                    <option value="S">舉球(S)</option>
+                    <option value="WB">主攻手(WB)</option>
+                    <option value="OP">副攻手(OP)</option>
+                    <option value="MB">攔中(MB)</option>
+                    <option value="L">自由球員(L)</option>
+                </select>
+            </div>
+            <div class="modal-row">
+                <label>照片</label>
+                <input type="file" id="playerPhoto" accept="image/*" />
+                <div id="photoPreview" class="photo-preview"></div>
+            </div>
+            <div class="modal-actions">
+                <button type="submit" class="save-btn">儲存</button>
+                <button type="button" class="cancel-btn" id="cancelEdit">取消</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<style>
+.court-container {
+    position: relative;
+    width: 60vw;
+    max-width: 600px;
+    aspect-ratio: 1;
+    margin: auto;
+    border: 2px solid #333;
+    background: #f5deb3;
+}
+#court {
+    position: absolute;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    z-index: 0;
+}
+.player-group {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    cursor: move;
+}
+.player {
+    width: 5.3vw; min-width: 29px; max-width: 46px;
+    height: 5.3vw; min-height: 29px; max-height: 46px;
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1em;
+    margin: 0 auto;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    user-select: none;
+    overflow: hidden;
+}
+.player img {
+    width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+}
+.player.blue { background: #3498db; }
+.player.red { background: #e74c3c; }
+.player-name {
+    margin-top: 2px;
+    font-size: 0.9em;
+    color: #333;
+    text-shadow: 0 1px 2px #fff, 0 0 2px #fff;
+    pointer-events: none;
+}
+
+/* Modal 樣式 */
+.modal-bg {
+    position: fixed; left: 0; top: 0; width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.3); z-index: 1000; display: flex; align-items: center; justify-content: center;
+}
+.modal {
+    background: #fff; border-radius: 8px; padding: 24px 32px; min-width: 340px; box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    z-index: 2001;
+    display: block !important;
+    position: relative;
+}
+.modal h3 { margin-top: 0; }
+.modal-row { margin-bottom: 16px; display: flex; align-items: center; }
+.modal-row label { width: 60px; }
+.modal-row input[type="text"], .modal-row input[type="number"], .modal-row select {
+    flex: 1; padding: 4px 8px; border: 1px solid #bbb; border-radius: 4px;
+}
+.photo-preview {
+    width: 48px; height: 48px; border: 1px solid #ccc; border-radius: 8px; margin-left: 12px; display: inline-block; background: #f5f5f5; object-fit: cover;
+}
+.modal-actions { text-align: right; }
+.save-btn, .cancel-btn {
+    padding: 6px 18px; border: none; border-radius: 4px; margin-left: 8px; font-size: 1em;
+}
+.save-btn { background: #3498db; color: #fff; }
+.cancel-btn { background: #eee; color: #333; }
+</style>
+
+<script>
+// 畫出排球場（9米 x 9米，不繪製任何線條）
+function drawCourt() {
+    var canvas = document.getElementById('court');
+    if (!canvas) {
+        canvas = document.createElement('canvas');
+        canvas.id = 'court';
+        document.querySelector('.court-container').prepend(canvas);
+    }
+    
+    // 設置畫布大小為 9 米 x 9 米
+    const courtSize = 9; // 9 米
+    const scale = Math.min(canvas.parentElement.offsetWidth, canvas.parentElement.offsetHeight) / courtSize; // 根據容器大小縮放
+
+    canvas.height = courtSize * scale; // 高度
+    canvas.width = courtSize * scale; // 寬度
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    ctx.strokeStyle = '#333';
+    ctx.lineWidth = 2;
+
+    // 畫下底線
+    ctx.beginPath();
+    ctx.moveTo(0, canvas.height); ctx.lineTo(canvas.width, canvas.height); // 下底線
+    ctx.stroke();
+
+    // 畫中線（只顯示中線以下）
+    ctx.beginPath();
+    ctx.moveTo(0, canvas.height / 2); ctx.lineTo(canvas.width, canvas.height / 2);
+    ctx.stroke();
+
+    // 畫三米線（虛線，從上方的底線往下1/3）
+    ctx.setLineDash([8, 8]);
+    ctx.beginPath();
+    const threeMeterLineY = canvas.height - (canvas.height / 3); // 計算三米線的 Y 坐標
+    ctx.moveTo(0, threeMeterLineY); ctx.lineTo(canvas.width, threeMeterLineY); // 三米線
+    ctx.stroke();
+    ctx.setLineDash([]);
+}
+window.addEventListener('resize', drawCourt);
+drawCourt();
+
+// 拖曳功能（針對 player-group）
+let dragging = null, offsetX = 0, offsetY = 0;
+const groups = document.querySelectorAll('.player-group');
+const court = document.querySelector('.court-container');
+
+groups.forEach(group => {
+    group.addEventListener('mousedown', function(e) {
+        dragging = group;
+        offsetX = e.offsetX;
+        offsetY = e.offsetY;
+    });
+});
+document.addEventListener('mousemove', function(e) {
+    if (dragging) {
+        let rect = court.getBoundingClientRect();
+        let x = e.clientX - rect.left;
+        let y = e.clientY - rect.top;
+        // 轉換成百分比
+        let leftPercent = (x / rect.width) * 100;
+        let topPercent = (y / rect.height) * 100;
+        // 限制在場內
+        leftPercent = Math.max(0, Math.min(leftPercent, 100));
+        topPercent = Math.max(0, Math.min(topPercent, 100));
+        dragging.style.left = leftPercent + '%';
+        dragging.style.top = topPercent + '%';
+    }
+});
+document.addEventListener('mouseup', function() {
+    dragging = null;
+});
+
+// ====== 編輯球員功能 ======
+let editingId = null;
+let playerData = {};
+// 初始化球員資料
+for (let i = 1; i <= 12; i++) {
+    playerData[i] = {
+        name: '球員' + ((i-1)%6+1),
+        number: ((i-1)%6+1),
+        position: '',
+        photo: '',
+    };
+}
+
+// 雙擊 player-group 彈出編輯視窗
+Array.from(document.querySelectorAll('.player-group')).forEach(group => {
+    group.addEventListener('dblclick', function(e) {
+        editingId = group.getAttribute('data-id');
+        const data = playerData[editingId];
+        document.getElementById('playerName').value = data.name;
+        document.getElementById('playerNumber').value = data.number;
+        document.getElementById('playerPosition').value = data.position || 'S';
+        document.getElementById('playerPhoto').value = '';
+        // 預覽照片
+        const preview = document.getElementById('photoPreview');
+        preview.innerHTML = '';
+        if (data.photo) {
+            const img = document.createElement('img');
+            img.src = data.photo;
+            img.style.width = '48px';
+            img.style.height = '48px';
+            img.style.objectFit = 'cover';
+            img.style.borderRadius = '8px';
+            preview.appendChild(img);
+        }
+        document.getElementById('editModal').style.display = 'flex';
+    });
+});
+
+// 預覽上傳照片
+const photoInput = document.getElementById('playerPhoto');
+photoInput.addEventListener('change', function(e) {
+    const file = e.target.files[0];
+    const preview = document.getElementById('photoPreview');
+    preview.innerHTML = '';
+    if (file) {
+        const reader = new FileReader();
+        reader.onload = function(evt) {
+            const img = document.createElement('img');
+            img.src = evt.target.result;
+            img.style.width = '48px';
+            img.style.height = '48px';
+            img.style.objectFit = 'cover';
+            img.style.borderRadius = '8px';
+            preview.appendChild(img);
+        };
+        reader.readAsDataURL(file);
+    }
+});
+
+// 儲存球員資料
+const editForm = document.getElementById('editForm');
+editForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (!editingId) return;
+    const name = document.getElementById('playerName').value;
+    const number = document.getElementById('playerNumber').value;
+    const position = document.getElementById('playerPosition').value;
+    const photoInput = document.getElementById('playerPhoto');
+    let photo = playerData[editingId].photo;
+    if (photoInput.files && photoInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = function(evt) {
+            photo = evt.target.result;
+            savePlayerData(editingId, name, number, position, photo);
+        };
+        reader.readAsDataURL(photoInput.files[0]);
+    } else {
+        savePlayerData(editingId, name, number, position, photo);
+    }
+});
+
+function savePlayerData(id, name, number, position, photo) {
+    playerData[id] = { name, number, position, photo };
+    // 更新畫面
+    const group = document.querySelector('.player-group[data-id="' + id + '"]');
+    const player = group.querySelector('.player');
+    const nameDiv = group.querySelector('.player-name');
+    nameDiv.textContent = name;
+    if (photo) {
+        player.innerHTML = `<img src="${photo}" alt="photo" />`;
+    } else {
+        player.textContent = number;
+    }
+    document.getElementById('editModal').style.display = 'none';
+    editingId = null;
+}
+
+document.getElementById('cancelEdit').onclick = function() {
+    document.getElementById('editModal').style.display = 'none';
+    editingId = null;
+};
+</script>

@@ -1,0 +1,636 @@
+@{
+    ViewBag.Title = "登入/註冊";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewBag.Title</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .login-container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            width: 100%;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .login-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .logo-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 36px;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .logo-text {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .logo-subtitle {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .auth-tabs {
+            display: flex;
+            margin-bottom: 30px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 4px;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 12px 20px;
+            background: transparent;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: #666;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+        }
+
+        .auth-form {
+            display: none;
+        }
+
+        .auth-form.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            outline: none;
+            background: #f8f9fa;
+        }
+
+        .form-input:focus {
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-input.error {
+            border-color: #dc3545;
+            background-color: #fff5f5;
+            box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+        }
+
+        .error-message {
+            color: #dc3545;
+            font-size: 14px;
+            margin-top: 8px;
+            display: none;
+            padding: 8px 12px;
+            background: #fff5f5;
+            border-radius: 8px;
+            border-left: 4px solid #dc3545;
+        }
+
+        .auth-btn {
+            width: 100%;
+            padding: 14px 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+            margin-top: 10px;
+        }
+
+        .auth-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .auth-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .form-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .input-icon {
+            position: relative;
+        }
+
+        .input-icon::before {
+            content: '';
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background-size: contain;
+            opacity: 0.5;
+            z-index: 1;
+        }
+
+        .input-icon.username::before {
+            content: '👤';
+            font-size: 16px;
+        }
+
+        .input-icon.password::before {
+            content: '🔒';
+            font-size: 16px;
+        }
+
+        .input-icon .form-input {
+            padding-left: 45px;
+        }
+
+        /* 載入動畫 */
+        .loading {
+            position: relative;
+            pointer-events: none;
+        }
+
+        .loading::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 20px;
+            height: 20px;
+            border: 2px solid transparent;
+            border-top: 2px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @@keyframes spin {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        /* 成功訊息樣式 */
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            display: none;
+        }
+
+        /* 響應式設計 */
+        @@media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+
+            .login-container {
+                padding: 30px 25px;
+                max-width: 400px;
+            }
+
+            .logo {
+                font-size: 28px;
+            }
+
+            .logo-text {
+                font-size: 24px;
+            }
+
+            .logo-subtitle {
+                font-size: 14px;
+            }
+
+            .form-title {
+                font-size: 20px;
+            }
+
+            .tab-btn {
+                padding: 10px 15px;
+                font-size: 14px;
+            }
+
+            .form-input {
+                padding: 12px 16px;
+                font-size: 15px;
+            }
+
+            .input-icon .form-input {
+                padding-left: 40px;
+            }
+
+            .auth-btn {
+                padding: 12px 18px;
+                font-size: 15px;
+            }
+        }
+
+        @@media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .login-container {
+                padding: 25px 20px;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            .logo-text {
+                font-size: 20px;
+            }
+
+            .tab-btn {
+                padding: 8px 12px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo-section">
+            <div class="logo">🏐</div>
+            <div class="logo-text">V_CoachBoard</div>
+            <div class="logo-subtitle">排球戰術板系統</div>
+        </div>
+
+        <div class="auth-tabs">
+            <button class="tab-btn active" onclick="switchTab('login')">登入</button>
+            <button class="tab-btn" onclick="switchTab('register')">註冊</button>
+        </div>
+
+        <div id="success-message" class="success-message"></div>
+
+        <!-- 登入表單 -->
+        <div id="login-form" class="auth-form active">
+            <h2 class="form-title">歡迎回來</h2>
+            <div class="form-group">
+                <label class="form-label">用戶名</label>
+                <div class="input-icon username">
+                    <input type="text" class="form-input" id="loginUsername" placeholder="請輸入用戶名" required />
+                </div>
+                <div id="loginUsernameError" class="error-message"></div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">密碼</label>
+                <div class="input-icon password">
+                    <input type="password" class="form-input" id="loginPassword" placeholder="請輸入密碼" required />
+                </div>
+                <div id="loginPasswordError" class="error-message"></div>
+            </div>
+            <button id="loginBtn" class="auth-btn">登入</button>
+        </div>
+
+        <!-- 註冊表單 -->
+        <div id="register-form" class="auth-form">
+            <h2 class="form-title">建立新帳號</h2>
+            <div class="form-group">
+                <label class="form-label">用戶名</label>
+                <div class="input-icon username">
+                    <input type="text" class="form-input" id="registerUsername" placeholder="請輸入用戶名" required />
+                </div>
+                <div id="registerUsernameError" class="error-message"></div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">密碼</label>
+                <div class="input-icon password">
+                    <input type="password" class="form-input" id="registerPassword" placeholder="請輸入密碼(至少6個字符)" required />
+                </div>
+                <div id="registerPasswordError" class="error-message"></div>
+            </div>
+            <button id="registerBtn" class="auth-btn">註冊</button>
+        </div>
+    </div>
+
+    <script>
+        // 切換標籤頁
+        function switchTab(tab) {
+            // 更新標籤按鈕
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // 更新表單顯示
+            document.querySelectorAll('.auth-form').forEach(form => form.classList.remove('active'));
+            document.getElementById(tab + '-form').classList.add('active');
+            
+            // 清除所有錯誤訊息和成功訊息
+            clearAllErrors('login');
+            clearAllErrors('register');
+            hideSuccessMessage();
+        }
+
+        // 顯示成功訊息
+        function showSuccessMessage(message) {
+            const successDiv = document.getElementById('success-message');
+            successDiv.textContent = message;
+            successDiv.style.display = 'block';
+            
+            setTimeout(() => {
+                hideSuccessMessage();
+            }, 3000);
+        }
+
+        // 隱藏成功訊息
+        function hideSuccessMessage() {
+            document.getElementById('success-message').style.display = 'none';
+        }
+
+        // 驗證函數
+        function validateInput(value, fieldName) {
+            const trimmedValue = value.trim();
+            
+            if (!trimmedValue) {
+                return { isValid: false, message: `${fieldName}不能為空白！` };
+            }
+            
+            if (trimmedValue.length === 0) {
+                return { isValid: false, message: `${fieldName}不能只包含空格！` };
+            }
+            
+            if (trimmedValue.length < 3) {
+                return { isValid: false, message: `${fieldName}至少需要3個字符！` };
+            }
+            
+            return { isValid: true, value: trimmedValue };
+        }
+
+        // 顯示錯誤訊息
+        function showError(inputId, errorId, message) {
+            const input = document.getElementById(inputId);
+            const errorDiv = document.getElementById(errorId);
+            
+            input.classList.add('error');
+            errorDiv.textContent = message;
+            errorDiv.style.display = 'block';
+        }
+
+        // 清除錯誤訊息
+        function clearError(inputId, errorId) {
+            const input = document.getElementById(inputId);
+            const errorDiv = document.getElementById(errorId);
+            
+            input.classList.remove('error');
+            errorDiv.style.display = 'none';
+        }
+
+        // 清除所有錯誤訊息
+        function clearAllErrors(prefix) {
+            clearError(prefix + 'Username', prefix + 'UsernameError');
+            clearError(prefix + 'Password', prefix + 'PasswordError');
+        }
+
+        // 設置載入狀態
+        function setLoading(buttonId, isLoading) {
+            const button = document.getElementById(buttonId);
+            button.disabled = isLoading;
+            
+            if (isLoading) {
+                button.classList.add('loading');
+                button.textContent = '';
+            } else {
+                button.classList.remove('loading');
+                button.textContent = buttonId === 'loginBtn' ? '登入' : '註冊';
+            }
+        }
+
+        // 註冊功能
+        document.getElementById('registerBtn').addEventListener('click', function() {
+            setLoading('registerBtn', true);
+            clearAllErrors('register');
+            hideSuccessMessage();
+            
+            const username = document.getElementById('registerUsername').value;
+            const password = document.getElementById('registerPassword').value;
+
+            const usernameValidation = validateInput(username, '用戶名');
+            if (!usernameValidation.isValid) {
+                showError('registerUsername', 'registerUsernameError', usernameValidation.message);
+                setLoading('registerBtn', false);
+                return;
+            }
+
+            const passwordValidation = validateInput(password, '密碼');
+            if (!passwordValidation.isValid) {
+                showError('registerPassword', 'registerPasswordError', passwordValidation.message);
+                setLoading('registerBtn', false);
+                return;
+            }
+
+            if (passwordValidation.value.length < 6) {
+                showError('registerPassword', 'registerPasswordError', '密碼至少需要6個字符！');
+                setLoading('registerBtn', false);
+                return;
+            }
+
+            fetch('/Home/Register', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ 
+                    username: usernameValidation.value, 
+                    password: passwordValidation.value 
+                })
+            })
+            .then(response => {
+                if (response.ok) {
+                    showSuccessMessage('註冊成功！請登入您的帳號。');
+                    document.getElementById('registerUsername').value = '';
+                    document.getElementById('registerPassword').value = '';
+                    clearAllErrors('register');
+                    
+                    // 自動切換到登入頁面
+                    setTimeout(() => {
+                        switchTab('login');
+                        document.getElementById('loginUsername').value = usernameValidation.value;
+                    }, 1500);
+                } else {
+                    return response.text().then(text => {
+                        showError('registerUsername', 'registerUsernameError', '註冊失敗：' + text);
+                    });
+                }
+            })
+            .catch(error => {
+                console.error('錯誤:', error);
+                showError('registerUsername', 'registerUsernameError', '註冊過程中發生錯誤！');
+            })
+            .finally(() => {
+                setLoading('registerBtn', false);
+            });
+        });
+
+        // 登入功能
+        document.getElementById('loginBtn').addEventListener('click', function() {
+            setLoading('loginBtn', true);
+            clearAllErrors('login');
+            hideSuccessMessage();
+            
+            const username = document.getElementById('loginUsername').value;
+            const password = document.getElementById('loginPassword').value;
+
+            const usernameValidation = validateInput(username, '用戶名');
+            if (!usernameValidation.isValid) {
+                showError('loginUsername', 'loginUsernameError', usernameValidation.message);
+                setLoading('loginBtn', false);
+                return;
+            }
+
+            const passwordValidation = validateInput(password, '密碼');
+            if (!passwordValidation.isValid) {
+                showError('loginPassword', 'loginPasswordError', passwordValidation.message);
+                setLoading('loginBtn', false);
+                return;
+            }
+
+            console.log('發送登入請求到 ASP.NET MVC');
+            console.log('登入資料:', { username: usernameValidation.value, password: '***' });
+            
+            fetch('/Home/Login', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ 
+                    username: usernameValidation.value, 
+                    password: passwordValidation.value 
+                })
+            })
+            .then(response => {
+                console.log('登入回應狀態:', response.status, response.ok);
+                console.log('完整回應:', response);
+                
+                if (response.ok) {
+                    console.log('登入成功！');
+                    showSuccessMessage('登入成功！正在跳轉...');
+                    
+                    console.log('準備跳轉到 /Board/Index');
+                    // 跳轉到主畫面
+                    setTimeout(() => {
+                        console.log('執行跳轉...');
+                        window.location.href = '/Board/Index';
+                    }, 1500);
+                } else {
+                    return response.text().then(text => {
+                        showError('loginUsername', 'loginUsernameError', '登入失敗：' + text);
+                    });
+                }
+            })
+            .catch(error => {
+                console.error('錯誤:', error);
+                showError('loginUsername', 'loginUsernameError', '登入過程中發生錯誤！');
+            })
+            .finally(() => {
+                setLoading('loginBtn', false);
+            });
+        });
+
+        // 即時清除錯誤訊息
+        ['loginUsername', 'loginPassword', 'registerUsername', 'registerPassword'].forEach(id => {
+            document.getElementById(id).addEventListener('input', function() {
+                const errorId = id + 'Error';
+                clearError(id, errorId);
+            });
+        });
+
+        // Enter 鍵提交
+        document.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                const activeForm = document.querySelector('.auth-form.active');
+                if (activeForm.id === 'login-form') {
+                    document.getElementById('loginBtn').click();
+                } else {
+                    document.getElementById('registerBtn').click();
+                }
+            }
+        });
+    </script>
+</body>
+</html>

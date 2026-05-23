@@ -1,0 +1,296 @@
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\appsettings.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.staticwebassets.runtime.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.exe
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.deps.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.runtimeconfig.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfoInputs.cache
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfo.cs
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.CoreCompileInputs.cache
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cache
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cs
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.V_CoachBoard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.build.V_CoachBoard.props
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.V_CoachBoard.props
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.V_CoachBoard.props
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\bundle\V_CoachBoard.styles.css
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\projectbundle\V_CoachBoard.bundle.scp.css
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\refint\V_CoachBoard.dll
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.genruntimeconfig.cache
+C:\Users\Lynn\source\repos\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\ref\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\appsettings.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.staticwebassets.runtime.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.exe
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.deps.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.runtimeconfig.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfoInputs.cache
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfo.cs
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.CoreCompileInputs.cache
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cache
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cs
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.V_CoachBoard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.build.V_CoachBoard.props
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.V_CoachBoard.props
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.V_CoachBoard.props
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\bundle\V_CoachBoard.styles.css
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\projectbundle\V_CoachBoard.bundle.scp.css
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\refint\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.genruntimeconfig.cache
+C:\Users\Lynn\Desktop\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\ref\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\appsettings.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.staticwebassets.runtime.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.exe
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.deps.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.runtimeconfig.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfoInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.CoreCompileInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.V_CoachBoard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.build.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\bundle\V_CoachBoard.styles.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\scopedcss\projectbundle\V_CoachBoard.bundle.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\refint\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.genruntimeconfig.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard\V_CoachBoard\obj\Debug\net8.0\ref\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\appsettings.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.staticwebassets.runtime.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.exe
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.deps.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.runtimeconfig.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfoInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.CoreCompileInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.V_CoachBoard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.build.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\scopedcss\bundle\V_CoachBoard.styles.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\scopedcss\projectbundle\V_CoachBoard.bundle.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\refint\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.genruntimeconfig.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_CoachBoard\obj\Debug\net8.0\ref\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0609\V_coachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.AssemblyReference.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.AssemblyReference.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfoInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.CoreCompileInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\refint\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\appsettings.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\libman.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.staticwebassets.runtime.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.exe
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.deps.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.runtimeconfig.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.V_CoachBoard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.build.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\scopedcss\bundle\V_CoachBoard.styles.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\scopedcss\projectbundle\V_CoachBoard.bundle.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachB.F340033E.Up2Date
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.genruntimeconfig.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0615\V_CoachBoard\obj\Debug\net8.0\ref\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\appsettings.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\libman.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.staticwebassets.runtime.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.exe
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.deps.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.runtimeconfig.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.AssemblyReference.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfoInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.AssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.csproj.CoreCompileInputs.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.RazorAssemblyInfo.cs
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.V_CoachBoard.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.build.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.V_CoachBoard.props
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\scopedcss\bundle\V_CoachBoard.styles.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\scopedcss\projectbundle\V_CoachBoard.bundle.scp.css
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachB.F340033E.Up2Date
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\refint\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.pdb
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.genruntimeconfig.cache
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\ref\V_CoachBoard.dll
+C:\Users\Lynn\Desktop\WebDesign_volleball\V_CoachBoard - 0616\V_CoachBoard\obj\Debug\net8.0\V_CoachBoard.sourcelink.json
